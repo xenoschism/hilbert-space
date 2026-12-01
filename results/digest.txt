@@ -1,0 +1,21 @@
+=== HILBERT-SPACE RESEARCH DIGEST (invariants: PASS) ===
+Exp1 (N=4 Locality Emergence):
+  TFIM_1D_N4 [Homotopy_Delta2]: D2 0.7706->1.46e-10, G=1.3395
+  TFIM_1D_N4 [CarrollSingh_G]: D2 0.7706->2.66e-03, G=0.0282
+  Heisenberg_1D_N4 [Homotopy_Delta2]: D2 0.8063->1.19e-06, G=1.5923
+  Heisenberg_1D_N4 [CarrollSingh_G]: D2 0.8063->3.58e-03, G=0.1558
+Exp2 (Spectral Obstruction Floors, worst-case margin):
+  All 10 spectra satisfy Theorem 2 floors (min G margin=0.5926; N=6 Rank1 D2*=0.6667>=1.21e-05)
+Exp3 (Phase Diagram means):
+  N=3 1-local      : k4= 2.219, G*=0.0001, D2*=0.0000
+  N=3 2-local_1D   : k4= 2.052, G*=0.0259, D2*=0.0000
+  N=3 GUE_chaotic  : k4= 1.948, G*=0.0248, D2*=0.0000
+  N=3 Spiked_gapped: k4= 6.083, G*=1.1334, D2*=0.1062
+  N=4 1-local      : k4= 2.292, G*=0.0063, D2*=0.0000
+  N=4 2-local_1D   : k4= 2.205, G*=0.0629, D2*=0.0000
+  N=4 GUE_chaotic  : k4= 2.063, G*=0.0272, D2*=0.0000
+  N=4 Spiked_gapped: k4=13.611, G*=1.7193, D2*=0.2520
+Exp4 (N=4 Emergent Geometry RMSE):
+  TFIM_1D_N4: J_ij RMSE=0.2263, d_ij RMSE=2.1022
+  Heisenberg_1D_N4: J_ij RMSE=0.2515, d_ij RMSE=1.3485
+Exp5 (Exact Rank-r Projector Minima, 12 cases): max |D1_num - D1_exact| = 4.99e-14

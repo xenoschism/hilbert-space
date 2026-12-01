@@ -1,0 +1,42 @@
+=== EXPERIMENT 1: SPONTANEOUS EMERGENCE OF LOCALITY (N=4, D=16) ===
+=== EXPERIMENT 4: EMERGENT GEOMETRY FROM BARE SPECTRUM (N=4, D=16) ===
+
+Model: TFIM_1D_N4
+  Scrambled : Delta_2 = 0.770574, Delta_1 = 0.968900, G = 3.600234
+  Rec(D2)   : Delta_2 = 0.000000, Delta_1 = 0.753490, G = 1.339538
+  Rec(G)    : Delta_2 = 0.002665, Delta_1 = 0.013077, G = 0.028163
+  Geometry  : Coupling J_ij RMSE = 0.226342, Emergent distance d(i,j) RMSE = 2.102182
+
+Model: Heisenberg_1D_N4
+  Scrambled : Delta_2 = 0.806252, Delta_1 = 0.980159, G = 3.757651
+  Rec(D2)   : Delta_2 = 0.000001, Delta_1 = 0.895659, G = 1.592285
+  Rec(G)    : Delta_2 = 0.003577, Delta_1 = 0.084015, G = 0.155777
+  Geometry  : Coupling J_ij RMSE = 0.251471, Emergent distance d(i,j) RMSE = 1.348534
+
+=== EXPERIMENT 2: SPECTRAL OBSTRUCTION FLOORS ===
+Rank1_Projector (N=3, D=8): k4=6.142857 (1-local ceil=2.333333), G*=1.269841 >= 0.071972, D1*=0.571429 >= 0.040484, D2*=0.142857 >= 0.000000
+Rank2_Projector (N=3, D=8): k4=2.333333 (1-local ceil=2.333333), G*=0.592593 >= 0.000000, D1*=0.333333 >= 0.000000, D2*=0.000000 >= 0.000000
+PowerLaw_1.5 (N=3, D=8): k4=5.037767 (1-local ceil=2.333333), G*=0.687387 >= 0.043222, D1*=0.344548 >= 0.024313, D2*=0.028151 >= 0.000000
+Rank1_Projector (N=4, D=16): k4=14.066667 (1-local ceil=2.500000), G*=2.001646 >= 0.205029, D1*=0.733333 >= 0.115329, D2*=0.333333 >= 0.000000
+Rank2_Projector (N=4, D=16): k4=6.142857 (1-local ceil=2.500000), G*=1.269841 >= 0.044629, D1*=0.571429 >= 0.025104, D2*=0.142857 >= 0.000000
+PowerLaw_1.5 (N=4, D=16): k4=10.790950 (1-local ceil=2.500000), G*=1.158454 >= 0.136906, D1*=0.506503 >= 0.077010, D2*=0.115196 >= 0.000000
+Rank1_Projector (N=5, D=32): k4=30.032258 (1-local ceil=2.600000), G*=2.761184 >= 0.360583, D1*=0.838710 >= 0.202828, D2*=0.516129 >= 0.000000
+Rank2_Projector (N=5, D=32): k4=14.066667 (1-local ceil=2.600000), G*=2.001646 >= 0.139736, D1*=0.733333 >= 0.078602, D2*=0.333333 >= 0.000000
+PowerLaw_1.5 (N=5, D=32): k4=22.197336 (1-local ceil=2.600000), G*=1.721181 >= 0.254985, D1*=0.649028 >= 0.143429, D2*=0.248532 >= 0.000000
+Rank1_Projector (N=6, D=64): k4=62.015873 (1-local ceil=2.666667), G*=3.528382 >= 0.519085, D1*=0.904762 >= 0.291985, D2*=0.666667 >= 0.000012
+
+=== EXPERIMENT 5: EXACT RANK-r PROJECTOR MINIMA (THEOREMS 4 & 5) ===
+N=3, r=1: min_hamming_sum=0, Delta1_exact=0.571429, Delta1_num=0.571429 (diff=0.000000), G_min_exact=1.269841, G_num=1.269841
+N=3, r=2: min_hamming_sum=2, Delta1_exact=0.333333, Delta1_num=0.333333 (diff=0.000000)
+N=3, r=3: min_hamming_sum=8, Delta1_exact=0.266667, Delta1_num=0.266667 (diff=0.000000)
+N=3, r=4: min_hamming_sum=16, Delta1_exact=0.000000, Delta1_num=0.000000 (diff=0.000000)
+N=4, r=1: min_hamming_sum=0, Delta1_exact=0.733333, Delta1_num=0.733333 (diff=0.000000), G_min_exact=2.001646, G_num=2.001646
+N=4, r=2: min_hamming_sum=2, Delta1_exact=0.571429, Delta1_num=0.571429 (diff=0.000000)
+N=4, r=3: min_hamming_sum=8, Delta1_exact=0.487179, Delta1_num=0.487179 (diff=0.000000)
+N=4, r=4: min_hamming_sum=16, Delta1_exact=0.333333, Delta1_num=0.333333 (diff=0.000000)
+N=4, r=5: min_hamming_sum=32, Delta1_exact=0.345455, Delta1_num=0.345455 (diff=0.000000)
+N=4, r=6: min_hamming_sum=50, Delta1_exact=0.266667, Delta1_num=0.266667 (diff=0.000000)
+N=4, r=7: min_hamming_sum=72, Delta1_exact=0.174603, Delta1_num=0.174603 (diff=0.000000)
+N=4, r=8: min_hamming_sum=96, Delta1_exact=0.000000, Delta1_num=0.000000 (diff=0.000000)
+
+Total simulation runtime: 5.933860 s

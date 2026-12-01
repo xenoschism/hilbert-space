@@ -1,0 +1,22 @@
+=== EXPERIMENT A: 3D EMERGENT SPACE (2x2x3 LATTICE, N=12) ===
+Ground energy E0 = -32.850140, gap = 1.625010, Lanczos residual = 0.000000
+MDS positive variance explained: 1D = 0.636261, 2D = 0.818130, 3D = 1.000000
+Distance Pearson correlation (true Euclidean vs emergent d_ij) = 0.991568
+Procrustes 3D coordinate RMSE = 0.077262
+
+=== EXPERIMENT B: EMERGENT GRAVITY BACKREACTION (theta=pi/2 at x0=4) ===
+Injected energy dE = 7.334836
+Total entanglement shift dS_tot = 1.567790
+Local distance shift dd_loc = -1.050438
+Local Ricci curvature shift dR_x0 = -14.580798, dR_tot = -26.403952
+
+=== EXPERIMENT C: QUANTUM ETHER LIGHT CONE (N=14 CHAIN, D=16384) ===
+Ground energy E0 = -23.222959, max norm drift = 0.000000
+Estimated emergent Lieb-Robinson velocity v_LR = 2.535675 sites/unit-time
+
+=== EXPERIMENT D: QUBIT ETHER & TORIC GAUGE DEFECTS (2x3 TORUS, N=12) ===
+Ground energy E0 = -12.206834
+Electric e-anyon pair (Z_0): dE = 3.974098, flipped star <A_00> = -0.982032
+Magnetic m-anyon pair (X_0): dE = 3.952568, flipped plaq <B_00> = -0.982032
+
+Total spacetime_sim runtime: 0.857994 s

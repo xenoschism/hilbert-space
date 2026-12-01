@@ -1,0 +1,25 @@
+{
+  "research-post-tool-sync": {
+    "PostToolUse": [
+      {
+        "matcher": "edit_file|write_file|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ../scripts/hook_post_edit.py",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  },
+  "research-session-digest": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ../scripts/hook_session_start.py",
+        "timeout": 5
+      }
+    ]
+  }
+}

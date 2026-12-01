@@ -1,0 +1,6 @@
+build/
+*.o
+__pycache__/
+*.pyc
+results/last_run.log
+results/.hook_status.txt

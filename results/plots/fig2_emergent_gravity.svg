@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="480" viewBox="0 0 1040 480">
+<title>Emergent Gravity: Entanglement &amp; Ricci Curvature Response</title>
+<style>
+  text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #1e293b; }
+  .title { font-size: 18px; font-weight: 700; }
+  .subtitle { font-size: 12px; fill: #475569; }
+  .panel-title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+  .axis-label { font-size: 12px; font-weight: 600; fill: #334155; }
+  .tick { font-size: 10px; fill: #475569; }
+  .node-label { font-size: 10px; font-weight: 700; fill: #0f172a; }
+</style>
+<rect width="1040" height="480" fill="#ffffff"/>
+<text x="28" y="34" class="title">Fig 2. Emergent Gravity Backreaction on the 3D Qubit Lattice (x₀ = node 4)</text>
+<text x="28" y="54" class="subtitle">Local excitation e^{-iθY₄} evolved by τ=0.5 under H: vacuum entanglement &amp; Forman–Ricci curvature backreact proportionally to injected energy δE.</text>
+<rect x="32" y="74" width="470" height="376" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="48" y="98" class="panel-title">A. Global Backreaction vs. Injected Energy δE</text>
+<rect x="94" y="118" width="340" height="274" fill="#ffffff" stroke="#cbd5e1"/>
+<polyline fill="none" stroke="#0284c7" stroke-width="2.5" points="94.0,392.0 102.3,368.1 126.5,332.3 164.1,290.5 211.5,249.1 264.0,212.7 316.5,183.3 363.9,161.8 401.5,148.1 425.7,142.9 434.0,147.0"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,3" points="94.0,364.2 102.3,378.3 126.5,367.5 164.1,336.5 211.5,291.7 264.0,239.7 316.5,188.6 363.9,150.9 401.5,140.0 425.7,157.8 434.0,192.6"/>
+<circle cx="94.0" cy="392.0" r="3.6" fill="#0284c7"/>
+<circle cx="102.3" cy="368.1" r="3.6" fill="#0284c7"/>
+<circle cx="126.5" cy="332.3" r="3.6" fill="#0284c7"/>
+<circle cx="164.1" cy="290.5" r="3.6" fill="#0284c7"/>
+<circle cx="211.5" cy="249.1" r="3.6" fill="#0284c7"/>
+<circle cx="264.0" cy="212.7" r="3.6" fill="#0284c7"/>
+<circle cx="316.5" cy="183.3" r="3.6" fill="#0284c7"/>
+<circle cx="363.9" cy="161.8" r="3.6" fill="#0284c7"/>
+<circle cx="401.5" cy="148.1" r="3.6" fill="#0284c7"/>
+<circle cx="425.7" cy="142.9" r="3.6" fill="#0284c7"/>
+<circle cx="434.0" cy="147.0" r="3.6" fill="#0284c7"/>
+<rect x="91.0" y="361.2" width="6" height="6" fill="#dc2626"/>
+<rect x="99.3" y="375.3" width="6" height="6" fill="#dc2626"/>
+<rect x="123.5" y="364.5" width="6" height="6" fill="#dc2626"/>
+<rect x="161.1" y="333.5" width="6" height="6" fill="#dc2626"/>
+<rect x="208.5" y="288.7" width="6" height="6" fill="#dc2626"/>
+<rect x="261.0" y="236.7" width="6" height="6" fill="#dc2626"/>
+<rect x="313.5" y="185.6" width="6" height="6" fill="#dc2626"/>
+<rect x="360.9" y="147.9" width="6" height="6" fill="#dc2626"/>
+<rect x="398.5" y="137.0" width="6" height="6" fill="#dc2626"/>
+<rect x="422.7" y="154.8" width="6" height="6" fill="#dc2626"/>
+<rect x="431.0" y="189.6" width="6" height="6" fill="#dc2626"/>
+<text x="94.0" y="408" text-anchor="middle" class="tick">0.0</text>
+<text x="88" y="395.0" text-anchor="end" class="tick">0.00</text>
+<text x="440" y="395.0" text-anchor="start" class="tick" style="fill:#dc2626">-2.4</text>
+<text x="179.0" y="408" text-anchor="middle" class="tick">1.8</text>
+<text x="88" y="326.5" text-anchor="end" class="tick">0.44</text>
+<text x="440" y="326.5" text-anchor="start" class="tick" style="fill:#dc2626">3.5</text>
+<text x="264.0" y="408" text-anchor="middle" class="tick">3.7</text>
+<text x="88" y="258.0" text-anchor="end" class="tick">0.88</text>
+<text x="440" y="258.0" text-anchor="start" class="tick" style="fill:#dc2626">9.3</text>
+<text x="349.0" y="408" text-anchor="middle" class="tick">5.5</text>
+<text x="88" y="189.5" text-anchor="end" class="tick">1.32</text>
+<text x="440" y="189.5" text-anchor="start" class="tick" style="fill:#dc2626">15.1</text>
+<text x="434.0" y="408" text-anchor="middle" class="tick">7.3</text>
+<text x="88" y="121.0" text-anchor="end" class="tick">1.75</text>
+<text x="440" y="121.0" text-anchor="start" class="tick" style="fill:#dc2626">20.9</text>
+<text x="264.0" y="428" text-anchor="middle" class="axis-label">Injected Energy δE</text>
+<text x="50" y="255.0" text-anchor="middle" transform="rotate(-90 50 255.0)" class="axis-label" style="fill:#0284c7">Total Entanglement Shift δS_tot</text>
+<text x="486" y="255.0" text-anchor="middle" transform="rotate(90 486 255.0)" class="axis-label" style="fill:#dc2626">Curvature Well -δR(x₀)</text>
+<line x1="106" y1="136" x2="128" y2="136" stroke="#0284c7" stroke-width="2.5"/>
+<text x="134" y="140" class="tick">δS_tot (entanglement)</text>
+<line x1="106" y1="154" x2="128" y2="154" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,3"/>
+<text x="134" y="158" class="tick">-δR(x₀) (Ricci well)</text>
+<rect x="532" y="74" width="470" height="376" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="548" y="98" class="panel-title">B. Spatial Decay of Backreaction vs. 3D Distance r(i, x₀)</text>
+<rect x="594" y="118" width="340" height="274" fill="#ffffff" stroke="#cbd5e1"/>
+<line x1="594" y1="134.3" x2="934" y2="134.3" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<polyline fill="none" stroke="#0284c7" stroke-width="2.5" points="609.0,153.7 771.7,290.7 839.1,359.5 890.8,386.0"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.5" points="609.0,358.4 771.7,186.9 839.1,130.0 890.8,130.4"/>
+<circle cx="771.7" cy="277.5" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="768.2" y="182.9" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="839.1" cy="356.5" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="835.6" y="128.6" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="839.1" cy="356.5" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="835.6" y="128.6" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="890.8" cy="386.0" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="887.3" y="126.9" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="609.0" cy="153.7" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="605.5" y="354.9" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="771.7" cy="304.0" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="768.2" y="183.9" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="771.7" cy="304.0" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="768.2" y="183.9" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="839.1" cy="371.5" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="835.6" y="118.3" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="771.7" cy="277.5" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="768.2" y="182.9" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="839.1" cy="356.5" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="835.6" y="128.6" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="839.1" cy="356.5" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="835.6" y="128.6" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<circle cx="890.8" cy="386.0" r="4" fill="#0284c7" fill-opacity="0.8"/>
+<rect x="887.3" y="126.9" width="7" height="7" fill="#dc2626" fill-opacity="0.8"/>
+<text x="609.0" y="408" text-anchor="middle" class="tick">0.00</text>
+<text x="771.7" y="408" text-anchor="middle" class="tick">1.00</text>
+<text x="839.1" y="408" text-anchor="middle" class="tick">1.41</text>
+<text x="890.8" y="408" text-anchor="middle" class="tick">1.73</text>
+<text x="588" y="395.0" text-anchor="end" class="tick">0.00</text>
+<text x="940" y="395.0" text-anchor="start" class="tick" style="fill:#dc2626">-16.8</text>
+<text x="588" y="326.5" text-anchor="end" class="tick">0.13</text>
+<text x="940" y="326.5" text-anchor="start" class="tick" style="fill:#dc2626">-12.3</text>
+<text x="588" y="258.0" text-anchor="end" class="tick">0.26</text>
+<text x="940" y="258.0" text-anchor="start" class="tick" style="fill:#dc2626">-7.9</text>
+<text x="588" y="189.5" text-anchor="end" class="tick">0.39</text>
+<text x="940" y="189.5" text-anchor="start" class="tick" style="fill:#dc2626">-3.4</text>
+<text x="588" y="121.0" text-anchor="end" class="tick">0.53</text>
+<text x="940" y="121.0" text-anchor="start" class="tick" style="fill:#dc2626">1.1</text>
+<text x="764.0" y="428" text-anchor="middle" class="axis-label">3D Lattice Distance r(i, x₀)</text>
+<text x="550" y="255.0" text-anchor="middle" transform="rotate(-90 550 255.0)" class="axis-label" style="fill:#0284c7">Local Entropy Shift δS_i</text>
+<text x="988" y="255.0" text-anchor="middle" transform="rotate(90 988 255.0)" class="axis-label" style="fill:#dc2626">Ricci Shift δR_i</text>
+<circle cx="612" cy="352" r="4" fill="#0284c7"/>
+<text x="622" y="356" class="tick">δS_i (decays w/ r)</text>
+<rect x="608.5" y="367.5" width="7" height="7" fill="#dc2626"/>
+<text x="622" y="374" class="tick">δR_i (curvature well)</text>
+</svg>

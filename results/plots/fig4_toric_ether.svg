@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="440" viewBox="0 0 1040 440">
+<title>Toric Code Qubit Ether &amp; Emergent Gauge Defects</title>
+<style>
+  text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #1e293b; }
+  .title { font-size: 18px; font-weight: 700; }
+  .subtitle { font-size: 12px; fill: #475569; }
+  .panel-title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+  .axis-label { font-size: 12px; font-weight: 600; fill: #334155; }
+  .tick { font-size: 10px; fill: #475569; }
+  .node-label { font-size: 10px; font-weight: 700; fill: #0f172a; }
+</style>
+<rect width="1040" height="440" fill="#ffffff"/>
+<text x="28" y="34" class="title">Fig 4. Emergent Gauge Defects ("Whirls of Ether") on 2×3 Toric Code (N=12 Edge Qubits)</text>
+<text x="28" y="54" class="subtitle">Perturbed vacuum H = -∑A_v - ∑B_p - 0.15∑(X_e+Z_e) (E₀ = -12.21). Left: Electric e-anyon pair via Z₀ (δE = 3.97). Right: Magnetic m-anyon pair via X₀ (δE = 3.95).</text>
+<rect x="28" y="74" width="480" height="340" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="44" y="98" class="panel-title">A. Electric Charge Pair (Z₀ → Flipped Stars A_v)</text>
+<rect x="123" y="150" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="180.5" y="201.5" text-anchor="middle" class="tick">B=+0.98</text>
+<rect x="238" y="150" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="295.5" y="201.5" text-anchor="middle" class="tick">B=+0.98</text>
+<rect x="353" y="150" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="410.5" y="201.5" text-anchor="middle" class="tick">B=+0.98</text>
+<rect x="123" y="245" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="180.5" y="296.5" text-anchor="middle" class="tick">B=+0.98</text>
+<rect x="238" y="245" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="295.5" y="296.5" text-anchor="middle" class="tick">B=+0.98</text>
+<rect x="353" y="245" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="410.5" y="296.5" text-anchor="middle" class="tick">B=+0.98</text>
+<line x1="123" y1="150" x2="238" y2="150" stroke="rgb(235,238,244)" stroke-width="8.0"/>
+<text x="180.5" y="142" text-anchor="middle" class="node-label" style="fill:#b91c1c">e₀ (op)</text>
+<line x1="123" y1="150" x2="123" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="238" y1="150" x2="353" y2="150" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="238" y1="150" x2="238" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="353" y1="150" x2="468" y2="150" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="353" y1="150" x2="353" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="123" y1="245" x2="238" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="123" y1="245" x2="123" y2="340" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="238" y1="245" x2="353" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="238" y1="245" x2="238" y2="340" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="353" y1="245" x2="468" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="353" y1="245" x2="353" y2="340" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<circle cx="123" cy="150" r="14" fill="#ef4444" stroke="#0f172a" stroke-width="1.5"/>
+<text x="123" y="153.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">-0.98</text>
+<circle cx="238" cy="150" r="14" fill="#ef4444" stroke="#0f172a" stroke-width="1.5"/>
+<text x="238" y="153.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">-0.98</text>
+<circle cx="353" cy="150" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="353" y="153.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<circle cx="123" cy="245" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="123" y="248.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<circle cx="238" cy="245" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="238" y="248.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<circle cx="353" cy="245" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="353" y="248.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<text x="46" y="398" class="tick">Vertices ⟨A_v⟩: green ≈ +1, red ≈ -1 (e) | Plaquettes ⟨B_p⟩: blue ≈ +1, red ≈ -1 (m)</text>
+<rect x="528" y="74" width="480" height="340" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="544" y="98" class="panel-title">B. Magnetic Flux Pair (X₀ → Flipped Plaquettes B_p)</text>
+<rect x="623" y="150" width="115" height="95" fill="#fee2e2" stroke="#dc2626" stroke-dasharray="3,3"/>
+<text x="680.5" y="201.5" text-anchor="middle" class="tick">B=-0.98</text>
+<rect x="738" y="150" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="795.5" y="201.5" text-anchor="middle" class="tick">B=+0.98</text>
+<rect x="853" y="150" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="910.5" y="201.5" text-anchor="middle" class="tick">B=+0.98</text>
+<rect x="623" y="245" width="115" height="95" fill="#fee2e2" stroke="#dc2626" stroke-dasharray="3,3"/>
+<text x="680.5" y="296.5" text-anchor="middle" class="tick">B=-0.98</text>
+<rect x="738" y="245" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="795.5" y="296.5" text-anchor="middle" class="tick">B=+0.98</text>
+<rect x="853" y="245" width="115" height="95" fill="#e0f2fe" stroke="#94a3b8" stroke-dasharray="3,3"/>
+<text x="910.5" y="296.5" text-anchor="middle" class="tick">B=+0.98</text>
+<line x1="623" y1="150" x2="738" y2="150" stroke="rgb(235,238,244)" stroke-width="8.0"/>
+<text x="680.5" y="142" text-anchor="middle" class="node-label" style="fill:#b91c1c">e₀ (op)</text>
+<line x1="623" y1="150" x2="623" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="738" y1="150" x2="853" y2="150" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="738" y1="150" x2="738" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="853" y1="150" x2="968" y2="150" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="853" y1="150" x2="853" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="623" y1="245" x2="738" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="623" y1="245" x2="623" y2="340" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="738" y1="245" x2="853" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="738" y1="245" x2="738" y2="340" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="853" y1="245" x2="968" y2="245" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<line x1="853" y1="245" x2="853" y2="340" stroke="rgb(235,238,244)" stroke-width="5.0"/>
+<circle cx="623" cy="150" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="623" y="153.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<circle cx="738" cy="150" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="738" y="153.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<circle cx="853" cy="150" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="853" y="153.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<circle cx="623" cy="245" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="623" y="248.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<circle cx="738" cy="245" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="738" y="248.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<circle cx="853" cy="245" r="14" fill="#10b981" stroke="#0f172a" stroke-width="1.5"/>
+<text x="853" y="248.5" text-anchor="middle" class="tick" style="fill:#ffffff;font-weight:700">+0.98</text>
+<text x="546" y="398" class="tick">Vertices ⟨A_v⟩: green ≈ +1, red ≈ -1 (e) | Plaquettes ⟨B_p⟩: blue ≈ +1, red ≈ -1 (m)</text>
+</svg>
